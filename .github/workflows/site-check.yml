@@ -1,0 +1,32 @@
+name: Static site check
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+jobs:
+  site-check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Verify site entrypoint exists
+        run: test -f index.html
+
+      - name: Upload site artifact
+        uses: actions/upload-artifact@v6
+        with:
+          name: static-site
+          path: index.html
