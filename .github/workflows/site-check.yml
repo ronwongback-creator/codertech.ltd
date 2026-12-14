@@ -22,11 +22,23 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v5
 
-      - name: Verify site entrypoint exists
-        run: test -f index.html
+      - name: Verify site entrypoint and assets exist
+        run: |
+          test -f index.html
+          test -f products/index.html
+          test -f products/hipzap/index.html
+          test -f CNAME
+          test -f assets/site.css
+          test -f assets/site.js
+          test -f assets/codertech-mark.svg
+          test -f assets/hipzap-icon.png
 
       - name: Upload site artifact
         uses: actions/upload-artifact@v6
         with:
           name: static-site
-          path: index.html
+          path: |
+            index.html
+            products/
+            CNAME
+            assets/

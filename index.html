@@ -3,805 +3,154 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CODER TECH LTD | AI Compute Infrastructure & Anti-Fraud Intelligence</title>
+  <title>CODER TECH LTD. | Software company, London</title>
   <meta
     name="description"
-    content="CODER TECH LTD is focused on a gas-led, multi-energy AI compute center supported by wind, solar, and other green energy sources, alongside AI anti-fraud intelligence and commercial compute capacity sales."
+    content="CODER TECH LTD. is a software company registered in England and Wales. We design, build and operate our own apps, including Hipzap."
   />
-  <meta name="theme-color" content="#09111f" />
-  <meta property="og:title" content="CODER TECH LTD | AI Compute Infrastructure & Anti-Fraud Intelligence" />
-  <meta
-    property="og:description"
-    content="Energy-backed AI infrastructure for anti-fraud operations and commercial compute sales."
-  />
+  <meta name="theme-color" content="#0a0a0a" />
+  <link rel="canonical" href="https://codertech.ltd/" />
+  <link rel="icon" type="image/svg+xml" href="assets/codertech-mark.svg" />
   <meta property="og:type" content="website" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --bg: #f4f7fb;
-      --text: #0f172a;
-      --muted: #52607a;
-      --line: rgba(15, 23, 42, 0.1);
-      --primary: #2563eb;
-      --primary-2: #06b6d4;
-      --dark: #09111f;
-      --card: rgba(255, 255, 255, 0.88);
-      --shadow: 0 18px 42px rgba(15, 23, 42, 0.08);
-      --radius: 24px;
-      --container: 1160px;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      font-family: "Inter", "Segoe UI", Arial, sans-serif;
-      color: var(--text);
-      line-height: 1.65;
-      background:
-        radial-gradient(circle at top left, rgba(37, 99, 235, 0.07), transparent 0 24%),
-        linear-gradient(180deg, #fbfdff 0%, var(--bg) 100%);
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .container {
-      width: min(var(--container), calc(100% - 2rem));
-      margin: 0 auto;
-    }
-
-    .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-      backdrop-filter: blur(14px);
-      background: rgba(251, 253, 255, 0.84);
-      border-bottom: 1px solid rgba(15, 23, 42, 0.06);
-      transition: box-shadow 0.25s ease, background 0.25s ease;
-    }
-
-    .site-header.scrolled {
-      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
-      background: rgba(251, 253, 255, 0.96);
-    }
-
-    .nav {
-      min-height: 74px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-    }
-
-    .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.8rem;
-      font-weight: 800;
-      letter-spacing: 0.02em;
-    }
-
-    .brand-mark {
-      width: 42px;
-      height: 42px;
-      display: grid;
-      place-items: center;
-      border-radius: 12px;
-      color: #fff;
-      background: linear-gradient(135deg, var(--primary), var(--primary-2));
-      box-shadow: 0 10px 24px rgba(37, 99, 235, 0.24);
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 1.1rem;
-      list-style: none;
-      padding: 0;
-      margin: 0;
-      color: var(--muted);
-      font-weight: 600;
-    }
-
-    .nav-links a:hover {
-      color: var(--primary);
-    }
-
-    .nav-toggle {
-      display: none;
-      border: 0;
-      background: transparent;
-      cursor: pointer;
-      padding: 0.35rem;
-    }
-
-    .nav-toggle span {
-      display: block;
-      width: 24px;
-      height: 2px;
-      border-radius: 999px;
-      background: var(--text);
-    }
-
-    .nav-toggle span + span {
-      margin-top: 5px;
-    }
-
-    .hero {
-      padding: 5.5rem 0 3rem;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .hero::before,
-    .hero::after {
-      content: "";
-      position: absolute;
-      border-radius: 50%;
-      filter: blur(24px);
-      opacity: 0.55;
-      pointer-events: none;
-    }
-
-    .hero::before {
-      width: 280px;
-      height: 280px;
-      top: -70px;
-      right: -30px;
-      background: rgba(37, 99, 235, 0.16);
-    }
-
-    .hero::after {
-      width: 220px;
-      height: 220px;
-      bottom: 20px;
-      left: -40px;
-      background: rgba(6, 182, 212, 0.14);
-    }
-
-    .hero-grid,
-    .about-grid,
-    .project-grid,
-    .contact-box {
-      display: grid;
-      gap: 1rem;
-    }
-
-    .hero-grid {
-      grid-template-columns: 1.12fr 0.88fr;
-      align-items: center;
-    }
-
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      padding: 0.45rem 0.8rem;
-      border-radius: 999px;
-      border: 1px solid rgba(37, 99, 235, 0.15);
-      background: rgba(255, 255, 255, 0.8);
-      color: var(--primary);
-      font-size: 0.92rem;
-      font-weight: 700;
-    }
-
-    .hero h1 {
-      margin: 1rem 0 0;
-      font-size: clamp(2.6rem, 5vw, 4.3rem);
-      line-height: 1.05;
-      letter-spacing: -0.05em;
-      max-width: 12ch;
-    }
-
-    .accent {
-      background: linear-gradient(135deg, var(--primary), var(--primary-2));
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-    }
-
-    .hero p,
-    .panel p,
-    .info-card p,
-    .contact-copy p {
-      color: var(--muted);
-    }
-
-    .hero p {
-      margin: 1rem 0 0;
-      max-width: 62ch;
-      font-size: 1.03rem;
-    }
-
-    .hero-actions,
-    .contact-actions,
-    .tag-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.85rem;
-    }
-
-    .hero-actions,
-    .tag-row {
-      margin-top: 1.5rem;
-    }
-
-    .button {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.45rem;
-      padding: 0.92rem 1.15rem;
-      border-radius: 14px;
-      border: 1px solid transparent;
-      font-weight: 700;
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-
-    .button:hover {
-      transform: translateY(-1px);
-    }
-
-    .button-primary {
-      color: #fff;
-      background: linear-gradient(135deg, var(--primary), #3b82f6);
-      box-shadow: 0 14px 28px rgba(37, 99, 235, 0.2);
-    }
-
-    .button-secondary {
-      background: rgba(255, 255, 255, 0.88);
-      border-color: rgba(15, 23, 42, 0.08);
-      color: var(--text);
-    }
-
-    .hero-metrics,
-    .cards-grid,
-    .advantage-grid {
-      display: grid;
-      gap: 1rem;
-    }
-
-    .hero-metrics {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      margin-top: 1.5rem;
-    }
-
-    .metric,
-    .panel,
-    .info-card {
-      border: 1px solid rgba(255, 255, 255, 0.75);
-      background: var(--card);
-      box-shadow: var(--shadow);
-      backdrop-filter: blur(12px);
-    }
-
-    .metric {
-      padding: 0.95rem;
-      border-radius: 18px;
-    }
-
-    .metric strong {
-      display: block;
-      font-size: 1.05rem;
-      margin-bottom: 0.15rem;
-    }
-
-    .metric span {
-      color: var(--muted);
-      font-size: 0.92rem;
-    }
-
-    .panel {
-      border-radius: var(--radius);
-      padding: 1.35rem;
-    }
-
-    .kicker {
-      margin: 0 0 0.5rem;
-      color: #0f5bd6;
-      font-size: 0.8rem;
-      font-weight: 800;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-    }
-
-    .check-list {
-      list-style: none;
-      margin: 1rem 0 0;
-      padding: 0;
-      display: grid;
-      gap: 0.7rem;
-    }
-
-    .check-list li {
-      display: flex;
-      gap: 0.6rem;
-      align-items: flex-start;
-      color: var(--muted);
-    }
-
-    .check-list li::before {
-      content: "✓";
-      color: var(--primary);
-      font-weight: 800;
-    }
-
-    .section {
-      padding: 1.5rem 0 4rem;
-    }
-
-    .section[id] {
-      scroll-margin-top: 96px;
-    }
-
-    .section-muted {
-      background: linear-gradient(180deg, rgba(233, 241, 255, 0.55), rgba(244, 247, 251, 0.95));
-    }
-
-    .section-header {
-      text-align: center;
-      margin-bottom: 1.5rem;
-    }
-
-    .section-header h2 {
-      margin: 0;
-      font-size: clamp(1.8rem, 3vw, 2.5rem);
-    }
-
-    .section-header p {
-      max-width: 72ch;
-      margin: 0.7rem auto 0;
-      color: var(--muted);
-    }
-
-    .about-grid {
-      grid-template-columns: 1.1fr 0.9fr;
-      align-items: stretch;
-    }
-
-    .project-grid {
-      grid-template-columns: 1.15fr 0.85fr;
-      align-items: start;
-    }
-
-    .cards-grid {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .advantage-grid {
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-    }
-
-    .info-card {
-      padding: 1.2rem;
-      border-radius: 20px;
-    }
-
-    .info-icon {
-      width: 44px;
-      height: 44px;
-      display: grid;
-      place-items: center;
-      border-radius: 12px;
-      margin-bottom: 0.8rem;
-      background: linear-gradient(135deg, rgba(37, 99, 235, 0.12), rgba(6, 182, 212, 0.12));
-      font-size: 1.2rem;
-    }
-
-    .info-card h3,
-    .panel h3,
-    .panel h2 {
-      margin: 0;
-    }
-
-    .tag {
-      padding: 0.45rem 0.75rem;
-      border-radius: 999px;
-      background: rgba(37, 99, 235, 0.08);
-      color: #1d4ed8;
-      font-size: 0.9rem;
-      font-weight: 600;
-    }
-
-    .contact-box {
-      grid-template-columns: 1fr;
-      align-items: center;
-    }
-
-    .contact-email {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.55rem;
-      margin-top: 0.5rem;
-      padding: 0.88rem 1rem;
-      border-radius: 14px;
-      background: rgba(255, 255, 255, 0.88);
-      border: 1px solid var(--line);
-      color: var(--primary);
-      font-weight: 700;
-      word-break: break-all;
-    }
-
-    .site-footer {
-      padding: 1.3rem 0 2rem;
-      text-align: center;
-      color: var(--muted);
-      border-top: 1px solid rgba(15, 23, 42, 0.08);
-    }
-
-    [data-reveal] {
-      opacity: 0;
-      transform: translateY(20px);
-      transition: opacity 0.55s ease, transform 0.55s ease;
-    }
-
-    [data-reveal].is-visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    @media (max-width: 980px) {
-      .hero-grid,
-      .about-grid,
-      .project-grid,
-      .contact-box,
-      .hero-metrics,
-      .cards-grid,
-      .advantage-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    @media (max-width: 860px) {
-      .nav-toggle {
-        display: inline-block;
-      }
-
-      .nav-links {
-        position: absolute;
-        top: calc(100% + 0.5rem);
-        left: 1rem;
-        right: 1rem;
-        display: none;
-        flex-direction: column;
-        align-items: flex-start;
-        padding: 1rem;
-        border-radius: 18px;
-        background: rgba(255, 255, 255, 0.96);
-        border: 1px solid var(--line);
-        box-shadow: var(--shadow);
-      }
-
-      .nav-links.open {
-        display: flex;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
-      }
-
-      *, *::before, *::after {
-        animation: none !important;
-        transition: none !important;
-      }
-
-      [data-reveal] {
-        opacity: 1;
-        transform: none;
-      }
-    }
-  </style>
+  <meta property="og:url" content="https://codertech.ltd/" />
+  <meta property="og:title" content="CODER TECH LTD." />
+  <meta property="og:description" content="A software company registered in England and Wales. We design, build and operate our own apps." />
+  <link rel="stylesheet" href="assets/site.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
   <header class="site-header">
     <div class="container nav">
-      <a href="#top" class="brand" aria-label="CODER TECH LTD home">
-        <span class="brand-mark">CT</span>
-        <span>CODER TECH LTD</span>
+      <a href="./" class="brand brand-lockup" aria-label="CODER TECH LTD. home">
+        <img src="assets/codertech-mark.svg" alt="" width="28" height="28" />
+        <span>CODER TECH LTD.</span>
       </a>
 
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
         <span></span>
         <span></span>
         <span></span>
       </button>
 
       <ul class="nav-links" id="nav-menu">
+        <li><a href="products/">Products</a></li>
         <li><a href="#about">About</a></li>
-        <li><a href="#infrastructure">Project</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </div>
   </header>
 
-  <main id="top">
-    <section class="hero">
-      <div class="container hero-grid">
-        <div data-reveal>
-          <div class="eyebrow">Energy-Backed AI Infrastructure</div>
-          <h1><span class="accent">AI Compute</span> for Security and Scale</h1>
-          <p>
-            CODER TECH LTD is centered on an AI compute center project powered primarily by natural gas,
-            complemented by wind, solar, and other green energy sources. This infrastructure supports two core profit engines:
-            AI anti-fraud intelligence and commercial compute capacity sales.
-          </p>
+  <main id="main">
+    <section class="hero hero-company" id="top">
+      <div class="container">
+        <p class="eyebrow">Software company · London</p>
+        <h1>We design, build and run our own apps.</h1>
+        <p class="hero-lead">
+          CODER TECH LTD. is a software company registered in England and Wales.
+          We build our own products and run them ourselves, from development to customer support.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#products">Our products</a>
+          <a class="button button-outline-light" href="#contact">Contact us</a>
+        </div>
+      </div>
+    </section>
 
-          <div class="hero-actions">
-            <a class="button button-primary" href="#infrastructure">Explore the Project</a>
-            <a class="button button-secondary" href="mailto:info@codertech.ltd">Contact Us</a>
+    <section class="section" id="products">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Products</p>
+          <h2>What we make</h2>
+        </div>
+
+        <article class="product-card">
+          <img src="assets/hipzap-icon.png" alt="Hipzap app icon" width="96" height="96" />
+          <div>
+            <h3>Hipzap</h3>
+            <p class="tagline">
+              Receipt bookkeeping and money overview. Photograph a receipt and Hipzap turns it into a
+              categorised expense entry, then rolls your entries into monthly totals, budgets and trends
+              for you and your family.
+            </p>
+            <ul class="platform-chips" aria-label="Platforms">
+              <li>iOS</li>
+              <li>Android</li>
+              <li>Web</li>
+              <li>Telegram Mini App</li>
+            </ul>
+            <div class="product-cta">
+              <a class="button button-dark" href="products/hipzap/">Learn more</a>
+              <a class="button button-outline-dark" href="https://hipzap.net" rel="noopener">Visit hipzap.net</a>
+            </div>
           </div>
+        </article>
+        <p class="note"><a href="products/">See all products →</a></p>
+      </div>
+    </section>
 
-          <div class="hero-metrics" aria-label="Core business highlights">
-            <div class="metric">
-              <strong>Energy Core</strong>
-              <span>Natural gas-led generation with wind and solar support</span>
-            </div>
-            <div class="metric">
-              <strong>AI Anti-Fraud</strong>
-              <span>Risk intelligence powered by dedicated compute resources</span>
-            </div>
-            <div class="metric">
-              <strong>Compute Sales</strong>
-              <span>Commercialized capacity for external AI workloads</span>
-            </div>
+    <section class="section section-alt" id="about">
+      <div class="container two-col">
+        <div class="about-copy">
+          <p class="kicker">About us</p>
+          <h2>Company information</h2>
+          <p class="about-first">
+            CODER TECH LTD. is a private limited company registered in England and Wales.
+            We develop and operate our products in-house across mobile, web and Telegram.
+          </p>
+        </div>
+
+        <dl class="facts">
+          <div>
+            <dt>Company name</dt>
+            <dd>CODER TECH LTD.</dd>
           </div>
-        </div>
-
-        <aside class="panel" data-reveal>
-          <p class="kicker">Primary Revenue Focus</p>
-          <h2>Integrated Infrastructure + AI Monetization</h2>
-          <p>
-            The operating model is built around owning and utilizing AI compute capacity for anti-fraud intelligence
-            and for the commercial sale of compute power.
-          </p>
-          <ul class="check-list">
-            <li>Energy-backed compute availability for continuous AI operations</li>
-            <li>Fraud detection and risk analysis supported by dedicated infrastructure</li>
-            <li>Revenue generation through compute leasing and AI-driven fraud intelligence</li>
-          </ul>
-        </aside>
-      </div>
-    </section>
-
-    <section id="about" class="section">
-      <div class="container">
-        <div class="section-header" data-reveal>
-          <h2>About CODER TECH LTD</h2>
-          <p>
-            CODER TECH LTD is focused on AI infrastructure and AI-based fraud prevention,
-            with a business model built on power-backed compute operations and long-term AI capacity utilization.
-          </p>
-        </div>
-
-        <div class="about-grid">
-          <article class="panel" data-reveal>
-            <p>
-              The company's strategic direction centers on a gas-led, multi-energy AI compute center project designed to deliver stable,
-              high-availability processing capacity for demanding AI workloads. Natural gas serves as the primary energy source,
-              supported by wind, solar, and other green energy inputs.
-            </p>
-            <p>
-              Internally, the compute platform supports AI anti-fraud intelligence for risk-sensitive digital environments.
-              Externally, the same infrastructure enables the sale of compute power to customers that require reliable capacity for training, inference, and other AI operations.
-            </p>
-            <ul class="check-list">
-              <li>Infrastructure-led business model with clear monetization paths</li>
-              <li>AI anti-fraud as a core application of proprietary compute resources</li>
-              <li>Commercial compute sales as a scalable revenue channel</li>
-            </ul>
-          </article>
-
-          <article class="panel" data-reveal>
-            <p class="kicker">Core Positioning</p>
-            <h3>What the company does</h3>
-            <div class="tag-row">
-              <span class="tag">AI Compute Center</span>
-              <span class="tag">Gas-Led Multi-Energy</span>
-              <span class="tag">Fraud Prevention</span>
-              <span class="tag">Compute Commercialization</span>
-            </div>
-            <ul class="check-list">
-              <li>Build and operate compute infrastructure with energy stability in mind</li>
-              <li>Deploy AI for fraud detection, risk scoring, and abnormal pattern analysis</li>
-              <li>Sell compute capacity into the AI market as a direct profit stream</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="infrastructure" class="section section-muted">
-      <div class="container">
-        <div class="section-header" data-reveal>
-          <h2>Flagship Project: AI Compute Center</h2>
-          <p>
-            The project is built around a natural gas power plant as the primary energy core of an AI compute center,
-            complemented by wind, solar, and other green energy sources to create a stable foundation for both anti-fraud intelligence
-            and commercial compute deployment.
-          </p>
-        </div>
-
-        <div class="project-grid">
-          <article class="panel" data-reveal>
-            <p class="kicker">Project Overview</p>
-            <h3>Energy-Backed AI Capacity</h3>
-            <p>
-              This flagship initiative combines energy supply logic with AI infrastructure planning.
-              By aligning compute operations with a gas-led, multi-energy backbone, the project is positioned to support continuous availability,
-              high processing demand, and long-term infrastructure utilization.
-            </p>
-            <div class="tag-row" aria-label="Project tags">
-              <span class="tag">Natural Gas + Green Energy</span>
-              <span class="tag">High-Availability Compute</span>
-              <span class="tag">AI Operations</span>
-              <span class="tag">Revenue-Oriented Infrastructure</span>
-            </div>
-          </article>
-
-          <article class="panel" data-reveal>
-            <p class="kicker">Strategic Value</p>
-            <h3>Why the platform is differentiated</h3>
-            <ul class="check-list">
-              <li>Stable energy backing for continuous, high-intensity AI workloads</li>
-              <li>Direct alignment between infrastructure ownership and revenue generation</li>
-              <li>Scalable capacity for proprietary anti-fraud operations and external compute sales</li>
-              <li>Strong positioning across AI risk intelligence and commercial compute markets</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="business" class="section">
-      <div class="container">
-        <div class="section-header" data-reveal>
-          <h2>Core Business Model</h2>
-          <p>
-            The company's revenue focus is concentrated on two primary lines: AI anti-fraud intelligence and the sale of compute capacity.
-          </p>
-        </div>
-
-        <div class="cards-grid">
-          <article class="info-card" data-reveal>
-            <div class="info-icon" aria-hidden="true">🛡️</div>
-            <h3>AI Anti-Fraud Intelligence</h3>
-            <p>
-              Use dedicated AI compute resources to detect suspicious transactions, abnormal behavior, account abuse patterns,
-              and other fraud-related signals in real time or near real time.
-            </p>
-            <ul class="check-list">
-              <li>Risk scoring and anomaly detection</li>
-              <li>Behavioral pattern analysis</li>
-              <li>AI-supported fraud monitoring workflows</li>
-            </ul>
-          </article>
-
-          <article class="info-card" data-reveal>
-            <div class="info-icon" aria-hidden="true">⚡</div>
-            <h3>Compute Capacity Sales</h3>
-            <p>
-              Monetize infrastructure by offering AI compute capacity to customers that require processing power for model training,
-              inference tasks, or other compute-intensive workloads.
-            </p>
-            <ul class="check-list">
-              <li>Commercial compute availability</li>
-              <li>Support for external AI workload demand</li>
-              <li>Scalable monetization from infrastructure utilization</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="advantages" class="section section-muted">
-      <div class="container">
-        <div class="section-header" data-reveal>
-          <h2>Strategic Advantages</h2>
-          <p>
-            The value proposition is strengthened by linking energy, compute infrastructure, and AI application monetization in one operating model.
-          </p>
-        </div>
-
-        <div class="advantage-grid">
-          <article class="info-card" data-reveal>
-            <div class="info-icon" aria-hidden="true">🔋</div>
-            <h3>Energy Stability</h3>
-            <p>A gas-led energy mix, complemented by wind and solar, provides a practical base for continuous AI compute operations.</p>
-          </article>
-
-          <article class="info-card" data-reveal>
-            <div class="info-icon" aria-hidden="true">📈</div>
-            <h3>Dual Revenue Logic</h3>
-            <p>One infrastructure base supports both internal anti-fraud operations and external compute monetization.</p>
-          </article>
-
-          <article class="info-card" data-reveal>
-            <div class="info-icon" aria-hidden="true">🧠</div>
-            <h3>Applied AI Focus</h3>
-            <p>Compute resources are tied directly to real AI use cases, especially fraud prevention and risk intelligence.</p>
-          </article>
-
-          <article class="info-card" data-reveal>
-            <div class="info-icon" aria-hidden="true">🌐</div>
-            <h3>Market Relevance</h3>
-            <p>The model addresses demand in both the AI security market and the expanding compute capacity market.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="section">
-      <div class="container">
-        <div class="panel contact-box" data-reveal>
-          <div class="contact-copy">
-            <p class="kicker">Contact</p>
-            <h2>Discuss infrastructure, anti-fraud, or compute capacity</h2>
-            <p>
-              For partnership discussions, compute capacity inquiries, or conversations around AI anti-fraud deployment,
-              contact CODER TECH LTD directly.
-            </p>
-            <a class="contact-email" href="mailto:info@codertech.ltd" aria-label="Email CODER TECH LTD">
-              <span>✉️</span>
-              <span>info@codertech.ltd</span>
-            </a>
+          <div>
+            <dt>Registered in</dt>
+            <dd>England and Wales</dd>
           </div>
+          <div>
+            <dt>Company number</dt>
+            <dd>16353079</dd>
+          </div>
+          <div>
+            <dt>Registered office</dt>
+            <dd>71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container two-col">
+        <div class="section-head">
+          <p class="kicker">Contact</p>
+          <h2>Get in touch</h2>
+          <p>For business enquiries, write to the company inbox. For help with an app, use that product's support address.</p>
         </div>
+
+        <ul class="contact-list">
+          <li class="contact-item">
+            <span>Company enquiries</span>
+            <a href="mailto:info@codertech.ltd">info@codertech.ltd</a>
+          </li>
+          <li class="contact-item">
+            <span>Hipzap app support</span>
+            <a href="mailto:support@hipzap.net">support@hipzap.net</a>
+          </li>
+        </ul>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container">
-      <p>© <span id="year"></span> CODER TECH LTD. All rights reserved.</p>
+      <p class="footer-name">© <span id="year">2026</span> CODER TECH LTD.</p>
+      <p>Registered in England and Wales, company number 16353079.</p>
+      <p>Registered office: 71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom.</p>
     </div>
   </footer>
 
-  <script>
-    const navToggle = document.querySelector('.nav-toggle');
-    const navMenu = document.querySelector('#nav-menu');
-    const siteHeader = document.querySelector('.site-header');
-
-    navToggle?.addEventListener('click', () => {
-      const isOpen = navMenu.classList.toggle('open');
-      navToggle.setAttribute('aria-expanded', String(isOpen));
-    });
-
-    navMenu?.querySelectorAll('a').forEach((link) => {
-      link.addEventListener('click', () => {
-        navMenu.classList.remove('open');
-        navToggle?.setAttribute('aria-expanded', 'false');
-      });
-    });
-
-    window.addEventListener('scroll', () => {
-      siteHeader?.classList.toggle('scrolled', window.scrollY > 10);
-    });
-
-    const revealItems = document.querySelectorAll('[data-reveal]');
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12 });
-
-    revealItems.forEach((item) => observer.observe(item));
-    document.querySelector('#year').textContent = new Date().getFullYear();
-  </script>
+  <script src="assets/site.js"></script>
 </body>
 </html>
