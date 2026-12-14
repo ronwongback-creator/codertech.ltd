@@ -3,81 +3,86 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CODER TECH LTD | AI Compute Infrastructure & Anti-Fraud Intelligence</title>
+  <title>CODER TECH LTD. | The company behind Hipzap</title>
   <meta
     name="description"
-    content="CODER TECH LTD is focused on a gas-led, multi-energy AI compute center supported by wind, solar, and other green energy sources, alongside AI anti-fraud intelligence and commercial compute capacity sales."
+    content="CODER TECH LTD. is a UK software company. We build Hipzap: photograph a receipt and get a categorised expense entry, with monthly totals, budgets and trends for you and your family."
   />
-  <meta name="theme-color" content="#09111f" />
-  <meta property="og:title" content="CODER TECH LTD | AI Compute Infrastructure & Anti-Fraud Intelligence" />
-  <meta
-    property="og:description"
-    content="Energy-backed AI infrastructure for anti-fraud operations and commercial compute sales."
-  />
+  <meta name="theme-color" content="#0a0a0a" />
+  <link rel="canonical" href="https://codertech.ltd/" />
+  <link rel="icon" type="image/png" href="assets/hipzap-icon.png" />
+  <link rel="apple-touch-icon" href="assets/hipzap-icon.png" />
   <meta property="og:type" content="website" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <meta property="og:url" content="https://codertech.ltd/" />
+  <meta property="og:title" content="CODER TECH LTD. | The company behind Hipzap" />
+  <meta property="og:description" content="We build Hipzap, a receipt bookkeeping and money overview app for iOS, Android, the web and Telegram." />
+  <meta property="og:image" content="https://codertech.ltd/assets/hipzap-icon.png" />
   <style>
     :root {
-      --bg: #f4f7fb;
-      --text: #0f172a;
-      --muted: #52607a;
-      --line: rgba(15, 23, 42, 0.1);
-      --primary: #2563eb;
-      --primary-2: #06b6d4;
-      --dark: #09111f;
-      --card: rgba(255, 255, 255, 0.88);
-      --shadow: 0 18px 42px rgba(15, 23, 42, 0.08);
-      --radius: 24px;
-      --container: 1160px;
+      --ink: #0a0a0a;
+      --paper: #ffffff;
+      --surface: #f5f5f5;
+      --line: #e3e3e3;
+      --text: #0a0a0a;
+      --muted: #5c5c5c;
+      --on-dark: #f1f1f1;
+      --on-dark-muted: #a3a3a3;
+      --blue: #0072f5;
+      --blue-mark: #008af7;
+      --radius: 4px;
+      --container: 1120px;
     }
 
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
-    html {
-      scroll-behavior: smooth;
-    }
+    html { scroll-behavior: smooth; }
 
     body {
       margin: 0;
-      font-family: "Inter", "Segoe UI", Arial, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
       color: var(--text);
-      line-height: 1.65;
-      background:
-        radial-gradient(circle at top left, rgba(37, 99, 235, 0.07), transparent 0 24%),
-        linear-gradient(180deg, #fbfdff 0%, var(--bg) 100%);
+      background: var(--paper);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
     }
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
+    a { color: inherit; }
+
+    img, svg { display: block; }
 
     .container {
-      width: min(var(--container), calc(100% - 2rem));
+      width: min(var(--container), calc(100% - 2.5rem));
       margin: 0 auto;
     }
 
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+    }
+
+    .skip-link:focus {
+      left: 1rem;
+      top: 1rem;
+      z-index: 2000;
+      padding: 0.5rem 0.75rem;
+      background: var(--paper);
+      color: var(--text);
+    }
+
+    /* Header */
     .site-header {
       position: sticky;
       top: 0;
       z-index: 1000;
-      backdrop-filter: blur(14px);
-      background: rgba(251, 253, 255, 0.84);
-      border-bottom: 1px solid rgba(15, 23, 42, 0.06);
-      transition: box-shadow 0.25s ease, background 0.25s ease;
-    }
-
-    .site-header.scrolled {
-      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
-      background: rgba(251, 253, 255, 0.96);
+      background: rgba(10, 10, 10, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      color: var(--on-dark);
     }
 
     .nav {
-      min-height: 74px;
+      min-height: 64px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -85,722 +90,605 @@
     }
 
     .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.8rem;
       font-weight: 800;
-      letter-spacing: 0.02em;
-    }
-
-    .brand-mark {
-      width: 42px;
-      height: 42px;
-      display: grid;
-      place-items: center;
-      border-radius: 12px;
-      color: #fff;
-      background: linear-gradient(135deg, var(--primary), var(--primary-2));
-      box-shadow: 0 10px 24px rgba(37, 99, 235, 0.24);
+      letter-spacing: 0.04em;
+      text-decoration: none;
+      font-size: 0.98rem;
     }
 
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 1.1rem;
+      gap: 1.75rem;
       list-style: none;
-      padding: 0;
       margin: 0;
-      color: var(--muted);
-      font-weight: 600;
+      padding: 0;
+      font-size: 0.95rem;
     }
 
-    .nav-links a:hover {
-      color: var(--primary);
+    .nav-links a {
+      text-decoration: none;
+      color: var(--on-dark-muted);
+      transition: color 0.15s ease;
     }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible { color: var(--on-dark); }
 
     .nav-toggle {
       display: none;
       border: 0;
       background: transparent;
       cursor: pointer;
-      padding: 0.35rem;
+      padding: 0.4rem;
     }
 
     .nav-toggle span {
       display: block;
-      width: 24px;
+      width: 22px;
       height: 2px;
-      border-radius: 999px;
-      background: var(--text);
+      background: var(--on-dark);
     }
 
-    .nav-toggle span + span {
-      margin-top: 5px;
-    }
+    .nav-toggle span + span { margin-top: 5px; }
 
-    .hero {
-      padding: 5.5rem 0 3rem;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .hero::before,
-    .hero::after {
-      content: "";
-      position: absolute;
-      border-radius: 50%;
-      filter: blur(24px);
-      opacity: 0.55;
-      pointer-events: none;
-    }
-
-    .hero::before {
-      width: 280px;
-      height: 280px;
-      top: -70px;
-      right: -30px;
-      background: rgba(37, 99, 235, 0.16);
-    }
-
-    .hero::after {
-      width: 220px;
-      height: 220px;
-      bottom: 20px;
-      left: -40px;
-      background: rgba(6, 182, 212, 0.14);
-    }
-
-    .hero-grid,
-    .about-grid,
-    .project-grid,
-    .contact-box {
-      display: grid;
-      gap: 1rem;
-    }
-
-    .hero-grid {
-      grid-template-columns: 1.12fr 0.88fr;
-      align-items: center;
-    }
-
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      padding: 0.45rem 0.8rem;
-      border-radius: 999px;
-      border: 1px solid rgba(37, 99, 235, 0.15);
-      background: rgba(255, 255, 255, 0.8);
-      color: var(--primary);
-      font-size: 0.92rem;
-      font-weight: 700;
-    }
-
-    .hero h1 {
-      margin: 1rem 0 0;
-      font-size: clamp(2.6rem, 5vw, 4.3rem);
-      line-height: 1.05;
-      letter-spacing: -0.05em;
-      max-width: 12ch;
-    }
-
-    .accent {
-      background: linear-gradient(135deg, var(--primary), var(--primary-2));
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-    }
-
-    .hero p,
-    .panel p,
-    .info-card p,
-    .contact-copy p {
-      color: var(--muted);
-    }
-
-    .hero p {
-      margin: 1rem 0 0;
-      max-width: 62ch;
-      font-size: 1.03rem;
-    }
-
-    .hero-actions,
-    .contact-actions,
-    .tag-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.85rem;
-    }
-
-    .hero-actions,
-    .tag-row {
-      margin-top: 1.5rem;
-    }
-
+    /* Buttons */
     .button {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 0.45rem;
-      padding: 0.92rem 1.15rem;
-      border-radius: 14px;
+      width: max-content;
+      max-width: 100%;
+      text-align: center;
+      padding: 0.8rem 1.25rem;
+      border-radius: var(--radius);
       border: 1px solid transparent;
       font-weight: 700;
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      font-size: 0.98rem;
+      text-decoration: none;
+      transition: opacity 0.15s ease, background 0.15s ease;
     }
 
-    .button:hover {
-      transform: translateY(-1px);
+    .button:hover { opacity: 0.88; }
+
+    .button-light {
+      background: var(--on-dark);
+      color: var(--ink);
     }
 
-    .button-primary {
-      color: #fff;
-      background: linear-gradient(135deg, var(--primary), #3b82f6);
-      box-shadow: 0 14px 28px rgba(37, 99, 235, 0.2);
+    .button-outline-light {
+      border-color: rgba(255, 255, 255, 0.28);
+      color: var(--on-dark);
     }
 
-    .button-secondary {
-      background: rgba(255, 255, 255, 0.88);
-      border-color: rgba(15, 23, 42, 0.08);
-      color: var(--text);
+    .button-dark {
+      background: var(--ink);
+      color: var(--paper);
     }
 
-    .hero-metrics,
-    .cards-grid,
-    .advantage-grid {
+    /* Hero */
+    .hero {
+      background: var(--ink);
+      color: var(--on-dark);
+      padding: 5.5rem 0 6rem;
+    }
+
+    .hero-grid {
       display: grid;
-      gap: 1rem;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 3rem;
+      align-items: center;
     }
 
-    .hero-metrics {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      margin-top: 1.5rem;
+    .eyebrow {
+      margin: 0 0 1rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--on-dark-muted);
     }
 
-    .metric,
-    .panel,
-    .info-card {
-      border: 1px solid rgba(255, 255, 255, 0.75);
-      background: var(--card);
-      box-shadow: var(--shadow);
-      backdrop-filter: blur(12px);
+    .hero h1 {
+      margin: 0;
+      font-size: clamp(2.4rem, 5.4vw, 4.2rem);
+      line-height: 1.05;
+      letter-spacing: -0.035em;
     }
 
-    .metric {
-      padding: 0.95rem;
-      border-radius: 18px;
+    .hero h1 .accent { color: var(--blue-mark); }
+
+    .hero-lead {
+      margin: 1.4rem 0 0;
+      max-width: 58ch;
+      font-size: 1.1rem;
+      color: var(--on-dark-muted);
     }
 
-    .metric strong {
-      display: block;
-      font-size: 1.05rem;
-      margin-bottom: 0.15rem;
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 2rem;
     }
 
-    .metric span {
-      color: var(--muted);
-      font-size: 0.92rem;
+    .hero-mark {
+      justify-self: center;
+      width: min(280px, 70vw);
+      aspect-ratio: 1;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 22%;
+      background: #0a0a0a;
+      display: grid;
+      place-items: center;
     }
 
-    .panel {
-      border-radius: var(--radius);
-      padding: 1.35rem;
-    }
+    .hero-mark svg { width: 100%; height: 100%; }
+
+    /* Sections */
+    .section { padding: 5.5rem 0; }
+
+    .section[id] { scroll-margin-top: 72px; }
+
+    .section-alt { background: var(--surface); }
+
+    .section-head { max-width: 680px; margin-bottom: 2.75rem; }
 
     .kicker {
-      margin: 0 0 0.5rem;
-      color: #0f5bd6;
+      margin: 0 0 0.6rem;
       font-size: 0.8rem;
-      font-weight: 800;
-      letter-spacing: 0.08em;
+      font-weight: 700;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
+      color: var(--blue);
     }
 
-    .check-list {
+    .section h2 {
+      margin: 0;
+      font-size: clamp(1.8rem, 3.2vw, 2.5rem);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    .section-head p {
+      margin: 1rem 0 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    /* Steps */
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      margin: 0;
+      padding: 0;
       list-style: none;
+      counter-reset: step;
+    }
+
+    .steps li {
+      background: var(--paper);
+      padding: 1.6rem 1.5rem;
+      counter-increment: step;
+    }
+
+    .steps li::before {
+      content: "0" counter(step);
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--blue);
+      margin-bottom: 0.6rem;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .steps h3, .feature h3 {
+      margin: 0 0 0.4rem;
+      font-size: 1.1rem;
+    }
+
+    .steps p, .feature p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    /* Features */
+    .features {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.25rem;
+    }
+
+    .feature {
+      padding: 1.5rem;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-left: 2px solid var(--blue);
+      border-radius: var(--radius);
+    }
+
+    .platforms {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.6rem 1.5rem;
+      margin-top: 3rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--line);
+    }
+
+    .platforms strong { margin-right: 0.5rem; }
+
+    .platform {
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .product-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 2rem;
+    }
+
+    .steps-note { margin: 1rem 0 3.5rem !important; }
+
+    .note {
+      margin: 1.25rem 0 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .policy-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem 1.25rem;
       margin: 1rem 0 0;
       padding: 0;
+      list-style: none;
+      font-size: 0.95rem;
+    }
+
+    .policy-links a { color: var(--blue); }
+
+    /* About / Contact */
+    .two-col {
       display: grid;
-      gap: 0.7rem;
-    }
-
-    .check-list li {
-      display: flex;
-      gap: 0.6rem;
-      align-items: flex-start;
-      color: var(--muted);
-    }
-
-    .check-list li::before {
-      content: "✓";
-      color: var(--primary);
-      font-weight: 800;
-    }
-
-    .section {
-      padding: 1.5rem 0 4rem;
-    }
-
-    .section[id] {
-      scroll-margin-top: 96px;
-    }
-
-    .section-muted {
-      background: linear-gradient(180deg, rgba(233, 241, 255, 0.55), rgba(244, 247, 251, 0.95));
-    }
-
-    .section-header {
-      text-align: center;
-      margin-bottom: 1.5rem;
-    }
-
-    .section-header h2 {
-      margin: 0;
-      font-size: clamp(1.8rem, 3vw, 2.5rem);
-    }
-
-    .section-header p {
-      max-width: 72ch;
-      margin: 0.7rem auto 0;
-      color: var(--muted);
-    }
-
-    .about-grid {
-      grid-template-columns: 1.1fr 0.9fr;
-      align-items: stretch;
-    }
-
-    .project-grid {
-      grid-template-columns: 1.15fr 0.85fr;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
       align-items: start;
     }
 
-    .cards-grid {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+    .about-copy .about-first { margin-top: 1rem; }
+
+    .about-copy p {
+      margin: 0 0 1rem;
+      color: var(--muted);
+      font-size: 1.05rem;
     }
 
-    .advantage-grid {
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-    }
-
-    .info-card {
-      padding: 1.2rem;
-      border-radius: 20px;
-    }
-
-    .info-icon {
-      width: 44px;
-      height: 44px;
-      display: grid;
-      place-items: center;
-      border-radius: 12px;
-      margin-bottom: 0.8rem;
-      background: linear-gradient(135deg, rgba(37, 99, 235, 0.12), rgba(6, 182, 212, 0.12));
-      font-size: 1.2rem;
-    }
-
-    .info-card h3,
-    .panel h3,
-    .panel h2 {
+    .facts {
       margin: 0;
+      border-top: 1px solid var(--line);
     }
 
-    .tag {
-      padding: 0.45rem 0.75rem;
-      border-radius: 999px;
-      background: rgba(37, 99, 235, 0.08);
-      color: #1d4ed8;
-      font-size: 0.9rem;
-      font-weight: 600;
+    .facts div {
+      display: grid;
+      grid-template-columns: 11rem 1fr;
+      gap: 1rem;
+      padding: 0.9rem 0;
+      border-bottom: 1px solid var(--line);
     }
 
-    .contact-box {
-      grid-template-columns: 1fr;
-      align-items: center;
+    .facts dt { color: var(--muted); }
+
+    .facts dd { margin: 0; font-weight: 600; }
+
+    .contact-list {
+      display: grid;
+      gap: 1rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
     }
 
-    .contact-email {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.55rem;
-      margin-top: 0.5rem;
-      padding: 0.88rem 1rem;
-      border-radius: 14px;
-      background: rgba(255, 255, 255, 0.88);
+    .contact-item {
+      padding: 1.25rem 1.5rem;
+      background: var(--paper);
       border: 1px solid var(--line);
-      color: var(--primary);
+      border-radius: var(--radius);
+    }
+
+    .contact-item span {
+      display: block;
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .contact-item a {
       font-weight: 700;
+      font-size: 1.1rem;
+      color: var(--blue);
+      text-decoration: none;
       word-break: break-all;
     }
 
+    .contact-item a:hover { text-decoration: underline; }
+
+    /* Footer */
     .site-footer {
-      padding: 1.3rem 0 2rem;
-      text-align: center;
-      color: var(--muted);
-      border-top: 1px solid rgba(15, 23, 42, 0.08);
+      background: var(--ink);
+      color: var(--on-dark-muted);
+      padding: 2.5rem 0;
+      font-size: 0.9rem;
     }
 
-    [data-reveal] {
-      opacity: 0;
-      transform: translateY(20px);
-      transition: opacity 0.55s ease, transform 0.55s ease;
+    .site-footer p { margin: 0.25rem 0; }
+
+    .site-footer .footer-name {
+      color: var(--on-dark);
+      font-weight: 700;
     }
 
-    [data-reveal].is-visible {
-      opacity: 1;
-      transform: translateY(0);
+    a:focus-visible, button:focus-visible {
+      outline: 2px solid var(--blue);
+      outline-offset: 2px;
     }
 
-    @media (max-width: 980px) {
-      .hero-grid,
-      .about-grid,
-      .project-grid,
-      .contact-box,
-      .hero-metrics,
-      .cards-grid,
-      .advantage-grid {
-        grid-template-columns: 1fr;
-      }
+    @media (max-width: 960px) {
+      .hero-grid, .two-col { grid-template-columns: 1fr; }
+      .hero-mark { justify-self: start; width: 160px; order: -1; }
+      .features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
 
-    @media (max-width: 860px) {
-      .nav-toggle {
-        display: inline-block;
-      }
+    @media (max-width: 720px) {
+      .hero { padding: 3.5rem 0 4rem; }
+      .section { padding: 4rem 0; }
+      .steps, .features { grid-template-columns: 1fr; }
+      .facts div { grid-template-columns: 1fr; gap: 0.15rem; }
+
+      .nav-toggle { display: inline-block; }
 
       .nav-links {
         position: absolute;
-        top: calc(100% + 0.5rem);
-        left: 1rem;
-        right: 1rem;
+        top: 100%;
+        left: 0;
+        right: 0;
         display: none;
         flex-direction: column;
         align-items: flex-start;
-        padding: 1rem;
-        border-radius: 18px;
-        background: rgba(255, 255, 255, 0.96);
-        border: 1px solid var(--line);
-        box-shadow: var(--shadow);
+        gap: 0;
+        padding: 0.5rem 1.25rem 1rem;
+        background: var(--ink);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
       }
 
-      .nav-links.open {
-        display: flex;
+      .nav-links li { width: 100%; }
+
+      .nav-links a {
+        display: block;
+        padding: 0.7rem 0;
       }
+
+      .nav-links.open { display: flex; }
     }
 
     @media (prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
-      }
-
-      *, *::before, *::after {
-        animation: none !important;
-        transition: none !important;
-      }
-
-      [data-reveal] {
-        opacity: 1;
-        transform: none;
-      }
+      html { scroll-behavior: auto; }
+      * { transition: none !important; }
     }
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
   <header class="site-header">
     <div class="container nav">
-      <a href="#top" class="brand" aria-label="CODER TECH LTD home">
-        <span class="brand-mark">CT</span>
-        <span>CODER TECH LTD</span>
-      </a>
+      <a href="#top" class="brand" aria-label="CODER TECH LTD. home">CODER TECH LTD.</a>
 
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
         <span></span>
         <span></span>
         <span></span>
       </button>
 
       <ul class="nav-links" id="nav-menu">
+        <li><a href="#hipzap">Hipzap</a></li>
         <li><a href="#about">About</a></li>
-        <li><a href="#infrastructure">Project</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </div>
   </header>
 
-  <main id="top">
-    <section class="hero">
+  <main id="main">
+    <section class="hero" id="top">
       <div class="container hero-grid">
-        <div data-reveal>
-          <div class="eyebrow">Energy-Backed AI Infrastructure</div>
-          <h1><span class="accent">AI Compute</span> for Security and Scale</h1>
-          <p>
-            CODER TECH LTD is centered on an AI compute center project powered primarily by natural gas,
-            complemented by wind, solar, and other green energy sources. This infrastructure supports two core profit engines:
-            AI anti-fraud intelligence and commercial compute capacity sales.
+        <div>
+          <p class="eyebrow">CODER TECH LTD. presents</p>
+          <h1>Hipzap: snap the receipt, <span class="accent">see where the money goes.</span></h1>
+          <p class="hero-lead">
+            We are a UK software company, and Hipzap is what we build. Photograph a receipt and Hipzap
+            turns it into a categorised expense entry, then rolls your entries into monthly totals,
+            budgets and trends for you and your family.
           </p>
-
           <div class="hero-actions">
-            <a class="button button-primary" href="#infrastructure">Explore the Project</a>
-            <a class="button button-secondary" href="mailto:info@codertech.ltd">Contact Us</a>
-          </div>
-
-          <div class="hero-metrics" aria-label="Core business highlights">
-            <div class="metric">
-              <strong>Energy Core</strong>
-              <span>Natural gas-led generation with wind and solar support</span>
-            </div>
-            <div class="metric">
-              <strong>AI Anti-Fraud</strong>
-              <span>Risk intelligence powered by dedicated compute resources</span>
-            </div>
-            <div class="metric">
-              <strong>Compute Sales</strong>
-              <span>Commercialized capacity for external AI workloads</span>
-            </div>
+            <a class="button button-light" href="https://hipzap.net" rel="noopener">Visit hipzap.net</a>
+            <a class="button button-outline-light" href="#hipzap">How it works</a>
           </div>
         </div>
 
-        <aside class="panel" data-reveal>
-          <p class="kicker">Primary Revenue Focus</p>
-          <h2>Integrated Infrastructure + AI Monetization</h2>
-          <p>
-            The operating model is built around owning and utilizing AI compute capacity for anti-fraud intelligence
-            and for the commercial sale of compute power.
-          </p>
-          <ul class="check-list">
-            <li>Energy-backed compute availability for continuous AI operations</li>
-            <li>Fraud detection and risk analysis supported by dedicated infrastructure</li>
-            <li>Revenue generation through compute leasing and AI-driven fraud intelligence</li>
-          </ul>
-        </aside>
-      </div>
-    </section>
-
-    <section id="about" class="section">
-      <div class="container">
-        <div class="section-header" data-reveal>
-          <h2>About CODER TECH LTD</h2>
-          <p>
-            CODER TECH LTD is focused on AI infrastructure and AI-based fraud prevention,
-            with a business model built on power-backed compute operations and long-term AI capacity utilization.
-          </p>
-        </div>
-
-        <div class="about-grid">
-          <article class="panel" data-reveal>
-            <p>
-              The company's strategic direction centers on a gas-led, multi-energy AI compute center project designed to deliver stable,
-              high-availability processing capacity for demanding AI workloads. Natural gas serves as the primary energy source,
-              supported by wind, solar, and other green energy inputs.
-            </p>
-            <p>
-              Internally, the compute platform supports AI anti-fraud intelligence for risk-sensitive digital environments.
-              Externally, the same infrastructure enables the sale of compute power to customers that require reliable capacity for training, inference, and other AI operations.
-            </p>
-            <ul class="check-list">
-              <li>Infrastructure-led business model with clear monetization paths</li>
-              <li>AI anti-fraud as a core application of proprietary compute resources</li>
-              <li>Commercial compute sales as a scalable revenue channel</li>
-            </ul>
-          </article>
-
-          <article class="panel" data-reveal>
-            <p class="kicker">Core Positioning</p>
-            <h3>What the company does</h3>
-            <div class="tag-row">
-              <span class="tag">AI Compute Center</span>
-              <span class="tag">Gas-Led Multi-Energy</span>
-              <span class="tag">Fraud Prevention</span>
-              <span class="tag">Compute Commercialization</span>
-            </div>
-            <ul class="check-list">
-              <li>Build and operate compute infrastructure with energy stability in mind</li>
-              <li>Deploy AI for fraud detection, risk scoring, and abnormal pattern analysis</li>
-              <li>Sell compute capacity into the AI market as a direct profit stream</li>
-            </ul>
-          </article>
+        <div class="hero-mark" aria-hidden="true">
+          <svg viewBox="0 0 640 640" xmlns="http://www.w3.org/2000/svg" focusable="false">
+            <rect x="206" y="202" width="228" height="40" fill="#f1f1f1" />
+            <rect x="206" y="292" width="146" height="40" fill="#f1f1f1" />
+            <rect x="206" y="389" width="228" height="56" fill="#008af7" />
+          </svg>
         </div>
       </div>
     </section>
 
-    <section id="infrastructure" class="section section-muted">
+    <section class="section" id="hipzap">
       <div class="container">
-        <div class="section-header" data-reveal>
-          <h2>Flagship Project: AI Compute Center</h2>
+        <div class="section-head">
+          <p class="kicker">Our product</p>
+          <h2>Bookkeeping that starts with a photo</h2>
           <p>
-            The project is built around a natural gas power plant as the primary energy core of an AI compute center,
-            complemented by wind, solar, and other green energy sources to create a stable foundation for both anti-fraud intelligence
-            and commercial compute deployment.
+            Hipzap is a receipt bookkeeping and money overview app. It is built for people who want to know
+            what they spend without typing every line in by hand.
           </p>
         </div>
 
-        <div class="project-grid">
-          <article class="panel" data-reveal>
-            <p class="kicker">Project Overview</p>
-            <h3>Energy-Backed AI Capacity</h3>
-            <p>
-              This flagship initiative combines energy supply logic with AI infrastructure planning.
-              By aligning compute operations with a gas-led, multi-energy backbone, the project is positioned to support continuous availability,
-              high processing demand, and long-term infrastructure utilization.
-            </p>
-            <div class="tag-row" aria-label="Project tags">
-              <span class="tag">Natural Gas + Green Energy</span>
-              <span class="tag">High-Availability Compute</span>
-              <span class="tag">AI Operations</span>
-              <span class="tag">Revenue-Oriented Infrastructure</span>
-            </div>
-          </article>
+        <ol class="steps">
+          <li>
+            <h3>Snap a receipt</h3>
+            <p>Take a photo or pick one from your library.</p>
+          </li>
+          <li>
+            <h3>AI fills it in</h3>
+            <p>Hipzap reads the receipt and creates a categorised expense entry you can check and edit.</p>
+          </li>
+          <li>
+            <h3>See the overview</h3>
+            <p>Entries roll up into monthly totals, budgets and spending trends.</p>
+          </li>
+        </ol>
+        <p class="note steps-note">AI receipt reading is not available in every region. You can always add entries by hand.</p>
 
-          <article class="panel" data-reveal>
-            <p class="kicker">Strategic Value</p>
-            <h3>Why the platform is differentiated</h3>
-            <ul class="check-list">
-              <li>Stable energy backing for continuous, high-intensity AI workloads</li>
-              <li>Direct alignment between infrastructure ownership and revenue generation</li>
-              <li>Scalable capacity for proprietary anti-fraud operations and external compute sales</li>
-              <li>Strong positioning across AI risk intelligence and commercial compute markets</li>
-            </ul>
+        <div class="features">
+          <article class="feature">
+            <h3>Money overview</h3>
+            <p>Monthly totals, budgets and trends on one home screen, so you can see where the month is heading.</p>
+          </article>
+          <article class="feature">
+            <h3>Shared with family</h3>
+            <p>Share ledgers and membership cards with the people you live and spend with.</p>
+          </article>
+          <article class="feature">
+            <h3>Membership card wallet</h3>
+            <p>Save a loyalty card once and it syncs to every device, with the barcode ready at the till.</p>
+          </article>
+          <article class="feature">
+            <h3>Works offline</h3>
+            <p>Your records are saved on your device first and sync in the background when you are online.</p>
+          </article>
+          <article class="feature">
+            <h3>Multi-currency</h3>
+            <p>Record spending in the currency you paid in and view totals in your own.</p>
+          </article>
+          <article class="feature">
+            <h3>Manual entries are free</h3>
+            <p>Anything you record by hand is free. Hipzap Plus is an optional subscription for more AI receipt scans and cloud storage.</p>
           </article>
         </div>
+
+        <div class="platforms" aria-label="Available platforms">
+          <strong>Platforms</strong>
+          <span class="platform">iOS</span>
+          <span class="platform">Android</span>
+          <span class="platform">Web</span>
+          <span class="platform">Telegram Mini App</span>
+        </div>
+
+        <!-- TODO: add App Store / Google Play links here once the public store listings are live. -->
+        <div class="product-cta">
+          <a class="button button-dark" href="https://hipzap.net" rel="noopener">Open Hipzap on the web</a>
+        </div>
+
+        <ul class="policy-links" aria-label="Hipzap policies">
+          <li><a href="https://hipzap.net/policies/app/privacy" rel="noopener">Privacy Policy</a></li>
+          <li><a href="https://hipzap.net/policies/app/terms" rel="noopener">Terms of Use</a></li>
+          <li><a href="https://hipzap.net/policies/app/support" rel="noopener">Support</a></li>
+        </ul>
       </div>
     </section>
 
-    <section id="business" class="section">
-      <div class="container">
-        <div class="section-header" data-reveal>
-          <h2>Core Business Model</h2>
+    <section class="section section-alt" id="about">
+      <div class="container two-col">
+        <div class="about-copy">
+          <p class="kicker">About us</p>
+          <h2>The company behind Hipzap</h2>
+          <p class="about-first">
+            CODER TECH LTD. is a software company registered in England and Wales.
+            We design, build and operate Hipzap across iOS, Android, the web and Telegram.
+          </p>
           <p>
-            The company's revenue focus is concentrated on two primary lines: AI anti-fraud intelligence and the sale of compute capacity.
+            Hipzap is where our work is focused.
           </p>
         </div>
 
-        <div class="cards-grid">
-          <article class="info-card" data-reveal>
-            <div class="info-icon" aria-hidden="true">🛡️</div>
-            <h3>AI Anti-Fraud Intelligence</h3>
-            <p>
-              Use dedicated AI compute resources to detect suspicious transactions, abnormal behavior, account abuse patterns,
-              and other fraud-related signals in real time or near real time.
-            </p>
-            <ul class="check-list">
-              <li>Risk scoring and anomaly detection</li>
-              <li>Behavioral pattern analysis</li>
-              <li>AI-supported fraud monitoring workflows</li>
-            </ul>
-          </article>
-
-          <article class="info-card" data-reveal>
-            <div class="info-icon" aria-hidden="true">⚡</div>
-            <h3>Compute Capacity Sales</h3>
-            <p>
-              Monetize infrastructure by offering AI compute capacity to customers that require processing power for model training,
-              inference tasks, or other compute-intensive workloads.
-            </p>
-            <ul class="check-list">
-              <li>Commercial compute availability</li>
-              <li>Support for external AI workload demand</li>
-              <li>Scalable monetization from infrastructure utilization</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="advantages" class="section section-muted">
-      <div class="container">
-        <div class="section-header" data-reveal>
-          <h2>Strategic Advantages</h2>
-          <p>
-            The value proposition is strengthened by linking energy, compute infrastructure, and AI application monetization in one operating model.
-          </p>
-        </div>
-
-        <div class="advantage-grid">
-          <article class="info-card" data-reveal>
-            <div class="info-icon" aria-hidden="true">🔋</div>
-            <h3>Energy Stability</h3>
-            <p>A gas-led energy mix, complemented by wind and solar, provides a practical base for continuous AI compute operations.</p>
-          </article>
-
-          <article class="info-card" data-reveal>
-            <div class="info-icon" aria-hidden="true">📈</div>
-            <h3>Dual Revenue Logic</h3>
-            <p>One infrastructure base supports both internal anti-fraud operations and external compute monetization.</p>
-          </article>
-
-          <article class="info-card" data-reveal>
-            <div class="info-icon" aria-hidden="true">🧠</div>
-            <h3>Applied AI Focus</h3>
-            <p>Compute resources are tied directly to real AI use cases, especially fraud prevention and risk intelligence.</p>
-          </article>
-
-          <article class="info-card" data-reveal>
-            <div class="info-icon" aria-hidden="true">🌐</div>
-            <h3>Market Relevance</h3>
-            <p>The model addresses demand in both the AI security market and the expanding compute capacity market.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="section">
-      <div class="container">
-        <div class="panel contact-box" data-reveal>
-          <div class="contact-copy">
-            <p class="kicker">Contact</p>
-            <h2>Discuss infrastructure, anti-fraud, or compute capacity</h2>
-            <p>
-              For partnership discussions, compute capacity inquiries, or conversations around AI anti-fraud deployment,
-              contact CODER TECH LTD directly.
-            </p>
-            <a class="contact-email" href="mailto:info@codertech.ltd" aria-label="Email CODER TECH LTD">
-              <span>✉️</span>
-              <span>info@codertech.ltd</span>
-            </a>
+        <dl class="facts">
+          <div>
+            <dt>Company name</dt>
+            <dd>CODER TECH LTD.</dd>
           </div>
+          <div>
+            <dt>Registered in</dt>
+            <dd>England and Wales</dd>
+          </div>
+          <div>
+            <dt>Company number</dt>
+            <dd>16353079</dd>
+          </div>
+          <div>
+            <dt>Registered office</dt>
+            <dd>71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container two-col">
+        <div class="section-head">
+          <p class="kicker">Contact</p>
+          <h2>Get in touch</h2>
+          <p>Questions about the app go to Hipzap support. Everything else goes to the company inbox.</p>
         </div>
+
+        <ul class="contact-list">
+          <li class="contact-item">
+            <span>Hipzap app support</span>
+            <a href="mailto:support@hipzap.net">support@hipzap.net</a>
+          </li>
+          <li class="contact-item">
+            <span>Company enquiries</span>
+            <a href="mailto:info@codertech.ltd">info@codertech.ltd</a>
+          </li>
+        </ul>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container">
-      <p>© <span id="year"></span> CODER TECH LTD. All rights reserved.</p>
+      <p class="footer-name">© <span id="year">2026</span> CODER TECH LTD.</p>
+      <p>Registered in England and Wales, company number 16353079.</p>
+      <p>Registered office: 71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom.</p>
     </div>
   </footer>
 
   <script>
     const navToggle = document.querySelector('.nav-toggle');
     const navMenu = document.querySelector('#nav-menu');
-    const siteHeader = document.querySelector('.site-header');
 
     navToggle?.addEventListener('click', () => {
       const isOpen = navMenu.classList.toggle('open');
       navToggle.setAttribute('aria-expanded', String(isOpen));
+      navToggle.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
     });
 
     navMenu?.querySelectorAll('a').forEach((link) => {
       link.addEventListener('click', () => {
         navMenu.classList.remove('open');
         navToggle?.setAttribute('aria-expanded', 'false');
+        navToggle?.setAttribute('aria-label', 'Open menu');
       });
     });
 
-    window.addEventListener('scroll', () => {
-      siteHeader?.classList.toggle('scrolled', window.scrollY > 10);
-    });
-
-    const revealItems = document.querySelectorAll('[data-reveal]');
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12 });
-
-    revealItems.forEach((item) => observer.observe(item));
     document.querySelector('#year').textContent = new Date().getFullYear();
   </script>
 </body>
