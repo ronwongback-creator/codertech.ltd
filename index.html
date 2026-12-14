@@ -3,492 +3,29 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CODER TECH LTD. | The company behind Hipzap</title>
+  <title>CODER TECH LTD. | Software company, London</title>
   <meta
     name="description"
-    content="CODER TECH LTD. is a UK software company. We build Hipzap: photograph a receipt and get a categorised expense entry, with monthly totals, budgets and trends for you and your family."
+    content="CODER TECH LTD. is a software company registered in England and Wales. We design, build and operate our own apps, including Hipzap."
   />
   <meta name="theme-color" content="#0a0a0a" />
   <link rel="canonical" href="https://codertech.ltd/" />
-  <link rel="icon" type="image/png" href="assets/hipzap-icon.png" />
-  <link rel="apple-touch-icon" href="assets/hipzap-icon.png" />
+  <link rel="icon" type="image/svg+xml" href="assets/codertech-mark.svg" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://codertech.ltd/" />
-  <meta property="og:title" content="CODER TECH LTD. | The company behind Hipzap" />
-  <meta property="og:description" content="We build Hipzap, a receipt bookkeeping and money overview app for iOS, Android, the web and Telegram." />
-  <meta property="og:image" content="https://codertech.ltd/assets/hipzap-icon.png" />
-  <style>
-    :root {
-      --ink: #0a0a0a;
-      --paper: #ffffff;
-      --surface: #f5f5f5;
-      --line: #e3e3e3;
-      --text: #0a0a0a;
-      --muted: #5c5c5c;
-      --on-dark: #f1f1f1;
-      --on-dark-muted: #a3a3a3;
-      --blue: #0072f5;
-      --blue-mark: #008af7;
-      --radius: 4px;
-      --container: 1120px;
-    }
-
-    * { box-sizing: border-box; }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
-      color: var(--text);
-      background: var(--paper);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    a { color: inherit; }
-
-    img, svg { display: block; }
-
-    .container {
-      width: min(var(--container), calc(100% - 2.5rem));
-      margin: 0 auto;
-    }
-
-    .skip-link {
-      position: absolute;
-      left: -9999px;
-    }
-
-    .skip-link:focus {
-      left: 1rem;
-      top: 1rem;
-      z-index: 2000;
-      padding: 0.5rem 0.75rem;
-      background: var(--paper);
-      color: var(--text);
-    }
-
-    /* Header */
-    .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-      background: rgba(10, 10, 10, 0.92);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-      color: var(--on-dark);
-    }
-
-    .nav {
-      min-height: 64px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-    }
-
-    .brand {
-      font-weight: 800;
-      letter-spacing: 0.04em;
-      text-decoration: none;
-      font-size: 0.98rem;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 1.75rem;
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      font-size: 0.95rem;
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--on-dark-muted);
-      transition: color 0.15s ease;
-    }
-
-    .nav-links a:hover,
-    .nav-links a:focus-visible { color: var(--on-dark); }
-
-    .nav-toggle {
-      display: none;
-      border: 0;
-      background: transparent;
-      cursor: pointer;
-      padding: 0.4rem;
-    }
-
-    .nav-toggle span {
-      display: block;
-      width: 22px;
-      height: 2px;
-      background: var(--on-dark);
-    }
-
-    .nav-toggle span + span { margin-top: 5px; }
-
-    /* Buttons */
-    .button {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: max-content;
-      max-width: 100%;
-      text-align: center;
-      padding: 0.8rem 1.25rem;
-      border-radius: var(--radius);
-      border: 1px solid transparent;
-      font-weight: 700;
-      font-size: 0.98rem;
-      text-decoration: none;
-      transition: opacity 0.15s ease, background 0.15s ease;
-    }
-
-    .button:hover { opacity: 0.88; }
-
-    .button-light {
-      background: var(--on-dark);
-      color: var(--ink);
-    }
-
-    .button-outline-light {
-      border-color: rgba(255, 255, 255, 0.28);
-      color: var(--on-dark);
-    }
-
-    .button-dark {
-      background: var(--ink);
-      color: var(--paper);
-    }
-
-    /* Hero */
-    .hero {
-      background: var(--ink);
-      color: var(--on-dark);
-      padding: 5.5rem 0 6rem;
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.25fr 0.75fr;
-      gap: 3rem;
-      align-items: center;
-    }
-
-    .eyebrow {
-      margin: 0 0 1rem;
-      font-size: 0.82rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--on-dark-muted);
-    }
-
-    .hero h1 {
-      margin: 0;
-      font-size: clamp(2.4rem, 5.4vw, 4.2rem);
-      line-height: 1.05;
-      letter-spacing: -0.035em;
-    }
-
-    .hero h1 .accent { color: var(--blue-mark); }
-
-    .hero-lead {
-      margin: 1.4rem 0 0;
-      max-width: 58ch;
-      font-size: 1.1rem;
-      color: var(--on-dark-muted);
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-      margin-top: 2rem;
-    }
-
-    .hero-mark {
-      justify-self: center;
-      width: min(280px, 70vw);
-      aspect-ratio: 1;
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      border-radius: 22%;
-      background: #0a0a0a;
-      display: grid;
-      place-items: center;
-    }
-
-    .hero-mark svg { width: 100%; height: 100%; }
-
-    /* Sections */
-    .section { padding: 5.5rem 0; }
-
-    .section[id] { scroll-margin-top: 72px; }
-
-    .section-alt { background: var(--surface); }
-
-    .section-head { max-width: 680px; margin-bottom: 2.75rem; }
-
-    .kicker {
-      margin: 0 0 0.6rem;
-      font-size: 0.8rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--blue);
-    }
-
-    .section h2 {
-      margin: 0;
-      font-size: clamp(1.8rem, 3.2vw, 2.5rem);
-      line-height: 1.15;
-      letter-spacing: -0.02em;
-    }
-
-    .section-head p {
-      margin: 1rem 0 0;
-      color: var(--muted);
-      font-size: 1.05rem;
-    }
-
-    /* Steps */
-    .steps {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 1px;
-      background: var(--line);
-      border: 1px solid var(--line);
-      margin: 0;
-      padding: 0;
-      list-style: none;
-      counter-reset: step;
-    }
-
-    .steps li {
-      background: var(--paper);
-      padding: 1.6rem 1.5rem;
-      counter-increment: step;
-    }
-
-    .steps li::before {
-      content: "0" counter(step);
-      display: block;
-      font-size: 0.85rem;
-      font-weight: 700;
-      color: var(--blue);
-      margin-bottom: 0.6rem;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .steps h3, .feature h3 {
-      margin: 0 0 0.4rem;
-      font-size: 1.1rem;
-    }
-
-    .steps p, .feature p {
-      margin: 0;
-      color: var(--muted);
-    }
-
-    /* Features */
-    .features {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 1.25rem;
-    }
-
-    .feature {
-      padding: 1.5rem;
-      background: var(--paper);
-      border: 1px solid var(--line);
-      border-left: 2px solid var(--blue);
-      border-radius: var(--radius);
-    }
-
-    .platforms {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 0.6rem 1.5rem;
-      margin-top: 3rem;
-      padding-top: 2rem;
-      border-top: 1px solid var(--line);
-    }
-
-    .platforms strong { margin-right: 0.5rem; }
-
-    .platform {
-      font-weight: 600;
-      color: var(--muted);
-    }
-
-    .product-cta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-      margin-top: 2rem;
-    }
-
-    .steps-note { margin: 1rem 0 3.5rem !important; }
-
-    .note {
-      margin: 1.25rem 0 0;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    .policy-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.4rem 1.25rem;
-      margin: 1rem 0 0;
-      padding: 0;
-      list-style: none;
-      font-size: 0.95rem;
-    }
-
-    .policy-links a { color: var(--blue); }
-
-    /* About / Contact */
-    .two-col {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 3rem;
-      align-items: start;
-    }
-
-    .about-copy .about-first { margin-top: 1rem; }
-
-    .about-copy p {
-      margin: 0 0 1rem;
-      color: var(--muted);
-      font-size: 1.05rem;
-    }
-
-    .facts {
-      margin: 0;
-      border-top: 1px solid var(--line);
-    }
-
-    .facts div {
-      display: grid;
-      grid-template-columns: 11rem 1fr;
-      gap: 1rem;
-      padding: 0.9rem 0;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .facts dt { color: var(--muted); }
-
-    .facts dd { margin: 0; font-weight: 600; }
-
-    .contact-list {
-      display: grid;
-      gap: 1rem;
-      margin: 0;
-      padding: 0;
-      list-style: none;
-    }
-
-    .contact-item {
-      padding: 1.25rem 1.5rem;
-      background: var(--paper);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-    }
-
-    .contact-item span {
-      display: block;
-      color: var(--muted);
-      font-size: 0.92rem;
-      margin-bottom: 0.2rem;
-    }
-
-    .contact-item a {
-      font-weight: 700;
-      font-size: 1.1rem;
-      color: var(--blue);
-      text-decoration: none;
-      word-break: break-all;
-    }
-
-    .contact-item a:hover { text-decoration: underline; }
-
-    /* Footer */
-    .site-footer {
-      background: var(--ink);
-      color: var(--on-dark-muted);
-      padding: 2.5rem 0;
-      font-size: 0.9rem;
-    }
-
-    .site-footer p { margin: 0.25rem 0; }
-
-    .site-footer .footer-name {
-      color: var(--on-dark);
-      font-weight: 700;
-    }
-
-    a:focus-visible, button:focus-visible {
-      outline: 2px solid var(--blue);
-      outline-offset: 2px;
-    }
-
-    @media (max-width: 960px) {
-      .hero-grid, .two-col { grid-template-columns: 1fr; }
-      .hero-mark { justify-self: start; width: 160px; order: -1; }
-      .features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    }
-
-    @media (max-width: 720px) {
-      .hero { padding: 3.5rem 0 4rem; }
-      .section { padding: 4rem 0; }
-      .steps, .features { grid-template-columns: 1fr; }
-      .facts div { grid-template-columns: 1fr; gap: 0.15rem; }
-
-      .nav-toggle { display: inline-block; }
-
-      .nav-links {
-        position: absolute;
-        top: 100%;
-        left: 0;
-        right: 0;
-        display: none;
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 0;
-        padding: 0.5rem 1.25rem 1rem;
-        background: var(--ink);
-        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-      }
-
-      .nav-links li { width: 100%; }
-
-      .nav-links a {
-        display: block;
-        padding: 0.7rem 0;
-      }
-
-      .nav-links.open { display: flex; }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      * { transition: none !important; }
-    }
-  </style>
+  <meta property="og:title" content="CODER TECH LTD." />
+  <meta property="og:description" content="A software company registered in England and Wales. We design, build and operate our own apps." />
+  <link rel="stylesheet" href="assets/site.css" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
     <div class="container nav">
-      <a href="#top" class="brand" aria-label="CODER TECH LTD. home">CODER TECH LTD.</a>
+      <a href="./" class="brand brand-lockup" aria-label="CODER TECH LTD. home">
+        <img src="assets/codertech-mark.svg" alt="" width="28" height="28" />
+        <span>CODER TECH LTD.</span>
+      </a>
 
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
         <span></span>
@@ -497,7 +34,7 @@
       </button>
 
       <ul class="nav-links" id="nav-menu">
-        <li><a href="#hipzap">Hipzap</a></li>
+        <li><a href="#products">Products</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -505,104 +42,44 @@
   </header>
 
   <main id="main">
-    <section class="hero" id="top">
-      <div class="container hero-grid">
-        <div>
-          <p class="eyebrow">CODER TECH LTD. presents</p>
-          <h1>Hipzap: snap the receipt, <span class="accent">see where the money goes.</span></h1>
-          <p class="hero-lead">
-            We are a UK software company, and Hipzap is what we build. Photograph a receipt and Hipzap
-            turns it into a categorised expense entry, then rolls your entries into monthly totals,
-            budgets and trends for you and your family.
-          </p>
-          <div class="hero-actions">
-            <a class="button button-light" href="https://hipzap.net" rel="noopener">Visit hipzap.net</a>
-            <a class="button button-outline-light" href="#hipzap">How it works</a>
-          </div>
-        </div>
-
-        <div class="hero-mark" aria-hidden="true">
-          <svg viewBox="0 0 640 640" xmlns="http://www.w3.org/2000/svg" focusable="false">
-            <rect x="206" y="202" width="228" height="40" fill="#f1f1f1" />
-            <rect x="206" y="292" width="146" height="40" fill="#f1f1f1" />
-            <rect x="206" y="389" width="228" height="56" fill="#008af7" />
-          </svg>
+    <section class="hero hero-company" id="top">
+      <div class="container">
+        <p class="eyebrow">Software company · London</p>
+        <h1>We design, build and run our own apps.</h1>
+        <p class="hero-lead">
+          CODER TECH LTD. is a software company registered in England and Wales.
+          We build our own products and run them ourselves, from development to customer support.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#products">Our products</a>
+          <a class="button button-outline-light" href="#contact">Contact us</a>
         </div>
       </div>
     </section>
 
-    <section class="section" id="hipzap">
+    <section class="section" id="products">
       <div class="container">
         <div class="section-head">
-          <p class="kicker">Our product</p>
-          <h2>Bookkeeping that starts with a photo</h2>
-          <p>
-            Hipzap is a receipt bookkeeping and money overview app. It is built for people who want to know
-            what they spend without typing every line in by hand.
-          </p>
+          <p class="kicker">Products</p>
+          <h2>What we make</h2>
         </div>
 
-        <ol class="steps">
-          <li>
-            <h3>Snap a receipt</h3>
-            <p>Take a photo or pick one from your library.</p>
-          </li>
-          <li>
-            <h3>AI fills it in</h3>
-            <p>Hipzap reads the receipt and creates a categorised expense entry you can check and edit.</p>
-          </li>
-          <li>
-            <h3>See the overview</h3>
-            <p>Entries roll up into monthly totals, budgets and spending trends.</p>
-          </li>
-        </ol>
-        <p class="note steps-note">AI receipt reading is not available in every region. You can always add entries by hand.</p>
-
-        <div class="features">
-          <article class="feature">
-            <h3>Money overview</h3>
-            <p>Monthly totals, budgets and trends on one home screen, so you can see where the month is heading.</p>
-          </article>
-          <article class="feature">
-            <h3>Shared with family</h3>
-            <p>Share ledgers and membership cards with the people you live and spend with.</p>
-          </article>
-          <article class="feature">
-            <h3>Membership card wallet</h3>
-            <p>Save a loyalty card once and it syncs to every device, with the barcode ready at the till.</p>
-          </article>
-          <article class="feature">
-            <h3>Works offline</h3>
-            <p>Your records are saved on your device first and sync in the background when you are online.</p>
-          </article>
-          <article class="feature">
-            <h3>Multi-currency</h3>
-            <p>Record spending in the currency you paid in and view totals in your own.</p>
-          </article>
-          <article class="feature">
-            <h3>Manual entries are free</h3>
-            <p>Anything you record by hand is free. Hipzap Plus is an optional subscription for more AI receipt scans and cloud storage.</p>
-          </article>
-        </div>
-
-        <div class="platforms" aria-label="Available platforms">
-          <strong>Platforms</strong>
-          <span class="platform">iOS</span>
-          <span class="platform">Android</span>
-          <span class="platform">Web</span>
-          <span class="platform">Telegram Mini App</span>
-        </div>
-
-        <!-- TODO: add App Store / Google Play links here once the public store listings are live. -->
-        <div class="product-cta">
-          <a class="button button-dark" href="https://hipzap.net" rel="noopener">Open Hipzap on the web</a>
-        </div>
-
-        <ul class="policy-links" aria-label="Hipzap policies">
-          <li><a href="https://hipzap.net/policies/app/privacy" rel="noopener">Privacy Policy</a></li>
-          <li><a href="https://hipzap.net/policies/app/terms" rel="noopener">Terms of Use</a></li>
-          <li><a href="https://hipzap.net/policies/app/support" rel="noopener">Support</a></li>
-        </ul>
+        <article class="product-card">
+          <img src="assets/hipzap-icon.png" alt="Hipzap app icon" width="96" height="96" />
+          <div>
+            <h3>Hipzap</h3>
+            <p class="tagline">
+              Receipt bookkeeping and money overview. Photograph a receipt and Hipzap turns it into a
+              categorised expense entry, then rolls your entries into monthly totals, budgets and trends
+              for you and your family.
+            </p>
+            <p class="platform-line">iOS · Android · Web · Telegram Mini App</p>
+            <div class="product-cta">
+              <a class="button button-dark" href="hipzap/">Learn more</a>
+              <a class="button button-outline-dark" href="https://hipzap.net" rel="noopener">Visit hipzap.net</a>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -610,13 +87,10 @@
       <div class="container two-col">
         <div class="about-copy">
           <p class="kicker">About us</p>
-          <h2>The company behind Hipzap</h2>
+          <h2>Company information</h2>
           <p class="about-first">
-            CODER TECH LTD. is a software company registered in England and Wales.
-            We design, build and operate Hipzap across iOS, Android, the web and Telegram.
-          </p>
-          <p>
-            Hipzap is where our work is focused.
+            CODER TECH LTD. is a private limited company registered in England and Wales.
+            We develop and operate our products in-house across mobile, web and Telegram.
           </p>
         </div>
 
@@ -646,17 +120,17 @@
         <div class="section-head">
           <p class="kicker">Contact</p>
           <h2>Get in touch</h2>
-          <p>Questions about the app go to Hipzap support. Everything else goes to the company inbox.</p>
+          <p>For business enquiries, write to the company inbox. For help with an app, use that product's support address.</p>
         </div>
 
         <ul class="contact-list">
           <li class="contact-item">
-            <span>Hipzap app support</span>
-            <a href="mailto:support@hipzap.net">support@hipzap.net</a>
-          </li>
-          <li class="contact-item">
             <span>Company enquiries</span>
             <a href="mailto:info@codertech.ltd">info@codertech.ltd</a>
+          </li>
+          <li class="contact-item">
+            <span>Hipzap app support</span>
+            <a href="mailto:support@hipzap.net">support@hipzap.net</a>
           </li>
         </ul>
       </div>
@@ -671,25 +145,6 @@
     </div>
   </footer>
 
-  <script>
-    const navToggle = document.querySelector('.nav-toggle');
-    const navMenu = document.querySelector('#nav-menu');
-
-    navToggle?.addEventListener('click', () => {
-      const isOpen = navMenu.classList.toggle('open');
-      navToggle.setAttribute('aria-expanded', String(isOpen));
-      navToggle.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
-    });
-
-    navMenu?.querySelectorAll('a').forEach((link) => {
-      link.addEventListener('click', () => {
-        navMenu.classList.remove('open');
-        navToggle?.setAttribute('aria-expanded', 'false');
-        navToggle?.setAttribute('aria-label', 'Open menu');
-      });
-    });
-
-    document.querySelector('#year').textContent = new Date().getFullYear();
-  </script>
+  <script src="assets/site.js"></script>
 </body>
 </html>
