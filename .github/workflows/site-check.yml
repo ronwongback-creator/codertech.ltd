@@ -25,6 +25,7 @@ jobs:
       - name: Verify site entrypoint and assets exist
         run: |
           test -f index.html
+          test -f products/index.html
           test -f products/hipzap/index.html
           test -f CNAME
           test -f assets/site.css

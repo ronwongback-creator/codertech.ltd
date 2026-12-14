@@ -531,3 +531,7 @@ a:focus-visible, button:focus-visible {
   .product-card { grid-template-columns: 1fr; padding: 1.5rem; }
   .product-card img { width: 72px; height: 72px; }
 }
+
+.product-list { display: grid; gap: 1.25rem; }
+
+.note a { color: var(--blue); }
