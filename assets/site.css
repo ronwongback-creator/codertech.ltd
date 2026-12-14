@@ -503,11 +503,6 @@ a:focus-visible, button:focus-visible {
   font-size: 1.05rem;
 }
 
-.product-card .platform-line {
-  margin: 0.9rem 0 0;
-  font-size: 0.92rem;
-  color: var(--muted);
-}
 
 .product-card .product-cta { margin-top: 1.25rem; }
 
@@ -535,3 +530,94 @@ a:focus-visible, button:focus-visible {
 .product-list { display: grid; gap: 1.25rem; }
 
 .note a { color: var(--blue); }
+
+/* Platforms */
+.hero-platforms {
+  margin: 1rem 0 0;
+  font-weight: 600;
+  color: var(--on-dark);
+  letter-spacing: 0.02em;
+}
+
+.platform-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.platform-chips li {
+  padding: 0.3rem 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.platform-section {
+  margin-top: 4rem;
+  padding-top: 3rem;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 72px;
+}
+
+.platform-title {
+  margin: 0;
+  font-size: clamp(1.5rem, 2.6vw, 2rem);
+  letter-spacing: -0.02em;
+}
+
+.platform-intro {
+  margin: 0.75rem 0 0;
+  max-width: 62ch;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+.platform-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.platform-tile {
+  padding: 1.5rem;
+  background: var(--ink);
+  color: var(--on-dark);
+  border-radius: var(--radius);
+}
+
+.platform-tile h4 {
+  margin: 0 0 0.4rem;
+  font-size: 1.15rem;
+}
+
+.platform-tile p {
+  margin: 0;
+  color: var(--on-dark-muted);
+}
+
+.platform-tile a {
+  display: inline-block;
+  margin-top: 0.9rem;
+  color: var(--blue-mark);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.platform-tile a:hover { text-decoration: underline; }
+
+@media (max-width: 960px) {
+  .platform-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 520px) {
+  .platform-grid { grid-template-columns: 1fr; }
+}
+
+.platform-section + .policy-links { margin-top: 2.5rem; }
